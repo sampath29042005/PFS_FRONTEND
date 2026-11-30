@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 
+        absolute units -  fixed units
+        cm
+        mm
+        inch
+        px
+
+        relative units
+        1) percentages 
+        2) view port
+        3) rem - font-size
+
+
+        flexbox
+        it is 
+
+        1- flex-container(parent)
+        2- flex-item(child)
+         */
+         .parent{
+            background: lightpink;
+            display: flex;
+            flex-direction: row-reverse;
+            flex-direction: column;
+            flex-direction: column-reverse;
+            flex-direction: row;
+            flex-direction: row;
+            gap: 20px;
+            height: 100vh;
+            justify-content: center;
+            justify-content: end;
+            justify-content: start;
+            justify-content: space-evenly;
+            justify-content: space-between;
+            justify-content: space-around;
+            align-items: stretch;
+            align-items: start;
+            align-items: end;
+            align-items: center;
+            flex-wrap: wrap;
+            flex-wrap: wrap-reverse;
+            align-content: center;
+            align-content: end;
+            align-content: start;
+            align-content: space-around;
+            align-content: space-between;
+            align-content: space-evenly;
+            flex-flow: wrap row-reverse;
+            align-self: auto;
+         }
+         .child{
+            color: white;
+            background: darkred;
+            padding: 20px;
+            flex-basis: 25%;
+         }
+         header{
+            background: lightblue;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+         }
+         section{
+            height: 100vh;
+            background: lightseagreen;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+         }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>company name</h1>
+        <nav>
+            <button>home</button>
+            <button>about</button>
+            <button>services</button>
+        </nav>
+        
+    </header>
+    <section>
+        <div>
+            <h1>title</h1>
+        <p>Lorem ipsum dolor </p>
+        </div>
+    </section>
+    <div class="parent">
+        <div class="child" style="order: 1;">html</div>
+        <div class="child">css</div>
+        <div class="child">js</div>
+        <div class="child">react</div>
+        <div class="child">html</div>
+        <div class="child">css</div>
+        <div class="child">js</div>
+        <div class="child">react</div>
+        <div class="child">html</div>
+        <div class="child">css</div>
+        <div class="child">js</div>
+        <div class="child">react</div>
+        <div class="child">html</div>
+        <div class="child">css</div>
+        <div class="child">js</div>
+        <div class="child">react</div>
+        <div class="child">html</div>
+        <div class="child">css</div>
+        <div class="child">js</div>
+        <div class="child">react</div>
+
+    </div>
+</body>
+</html>
