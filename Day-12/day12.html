@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        header{
+            background: white;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+        .s1{
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 20px;
+        }
+        .s1 img{
+            width: 100%;
+            height: 100%;
+        }
+        .s2{
+            padding: 30px;
+            text-align: center;
+
+        }
+        .s2 button{
+            background: transparent;
+            border: none;
+            padding: 20px;
+            transition: all 0.4s;
+        }
+        .s2 button:hover{
+            background: black;
+            color: white;
+        }
+        .s3{
+            text-align: center;
+        }
+        footer{
+            padding: 30px;
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+        footer button{
+            background: black;
+            color: white;
+        }
+        footer a{
+            color: black;
+        }
+        .footerparent{
+            padding: 20px;
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr 4fr;
+            transition: all 0.3s;
+        }
+        .footerparent img{
+            width: 100%;
+            height: 100%;
+        }
+        .footerparent:hover{
+            background: lightgray;
+        }
+        @media screen and (width<900px) {
+            .s1,footer{
+                grid-template-columns: 1fr 1fr 1fr;
+    
+            }
+            .s3 img{
+                width: 200px;
+            }
+            html{
+                font-size: 5px;
+            }
+        }
+        @media screen and (width<600px) {
+            .s1,footer{
+                grid-template-columns: 1fr 1fr;
+    
+            }
+            .s3 img{
+                width: 200px;
+            }
+            html{
+                font-size: 5px;
+            }
+        }
+        @media screen and (width<400px) {
+            .s1,footer{
+                grid-template-columns: 1fr;
+    
+            }
+            .s3 img{
+                width: 200px;
+            }
+            html{
+                font-size: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><i class="fa-solid fa-bars"></i></h1>
+        <h1>My Food</h1>
+        <h1>Mail</h1>
+    </header>
+    <section class="s1">
+        <div class="card">
+            <div><img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="img"></div>
+            <h1>The Perfect Sandwich, A Real NYC Classic</h1>
+            <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+        </div>
+        <div class="card">
+            <div><img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="img"></div>
+            <h1>The Perfect Sandwich, A Real NYC Classic</h1>
+            <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+        </div>
+        <div class="card">
+            <div><img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="img"></div>
+            <h1>The Perfect Sandwich, A Real NYC Classic</h1>
+            <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+        </div>
+        <div class="card">
+            <div><img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="img"></div>
+            <h1>The Perfect Sandwich, A Real NYC Classic</h1>
+            <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+        </div>
+         <div class="card">
+            <div><img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="img"></div>
+            <h1>The Perfect Sandwich, A Real NYC Classic</h1>
+            <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+        </div>
+        <div class="card">
+            <div><img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="img"></div>
+            <h1>The Perfect Sandwich, A Real NYC Classic</h1>
+            <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+        </div>
+        <div class="card">
+            <div><img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="img"></div>
+            <h1>The Perfect Sandwich, A Real NYC Classic</h1>
+            <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+        </div>
+        <div class="card">
+            <div><img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="img"></div>
+            <h1>The Perfect Sandwich, A Real NYC Classic</h1>
+            <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+        </div>
+    </section>
+    <section class="s2">
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>4</button>
+    </section>
+    <section class="s3">
+        <h2>About Me, The Food Man</h2>
+        <img src="https://www.w3schools.com/w3images/chef.jpg" alt="img">
+        <h1>I am Who I Am!</h1>
+        <p>With Passion For Real, Good Food</p>
+        <p>Just me, myself and I, exploring the universe of unknownment. I have a heart of love and an interest in lorem ipsum and mauris neque quam blog. I want to share my world with you. Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+    </section>
+    <footer>
+        <div>
+             <h1>FOOTER</h1>
+            <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+            <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+            
+        </div>
+        <div>
+           <h1>BLOG POSTS</h1>
+            <div class="footerparent">
+                <div><img src="https://www.w3schools.com/w3images/workshop.jpg" alt="img"></div>
+                <div>
+                    <p>Lorem</p>
+                    <p>Sed mattis nunc</p>
+                </div>
+            </div>
+            <div class="footerparent">
+                <div><img src="https://www.w3schools.com/w3images/gondol.jpg" alt="img"></div>
+                <div>
+                    <p>Ipsum</p>
+                    <p>Praes tinci sed</p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <h1>POPULAR TAGS</h1>
+            <button>Travel</button>
+            <button>Travel</button>
+            <button>Travel</button>
+            <button>Travel</button>
+            <button>Travel</button>
+            <button>Travel</button>
+        </div>
+    </footer>
+</body>
+</html>

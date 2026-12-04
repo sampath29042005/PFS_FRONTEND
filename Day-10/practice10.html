@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet au Catering</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Times New Roman", Georgia, serif;
+            color: black;
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 12px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header a {
+            color: black;
+            text-decoration: none;
+            letter-spacing: 4px;
+            padding: 8px 16px;
+            transition: all 0.3s;
+        }
+
+        header a:hover {
+            background: lightgray;
+        }
+
+
+        .s1 {
+            height: 85vh;
+            background: url(https://www.w3schools.com/w3css/img_catering.jpg); 
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            align-items: flex-end;
+            padding: 24px 36px;
+        }
+
+        .s1 h1 {
+            font-size: 36px;
+            color:lightgray;
+        }
+
+        .s2,.s3 {
+            width: 75%;
+            margin: 0 auto;
+            padding: 64px 24px;
+            display: flex;
+            gap: 48px;
+            align-items: flex-start;
+            flex-basis: 50%;
+        }
+
+        
+
+        .s2 img,.s3 img {
+            width: 100%;
+            height: 100%;
+            border-radius: 4px;
+            
+        }
+
+        .s2 h1,.s3 h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 24px;
+        }
+
+        .s2 h4 {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 24px;
+        }
+
+        .s2 p {
+            margin-bottom: 18px;
+            font-size: 18px;
+        }
+
+        .s2 p:last-child {
+            color:rgb(117, 117, 117);
+        }
+
+        .s3 h2 {
+            font-size: 20px;
+            margin-top: 28px;
+            margin-bottom: 8px;
+        }
+
+        .s3 p {
+            color: rgb(117, 117, 117);
+            font-size: 15px;
+        }
+
+        .s4 {
+            width: 100%;
+            margin: 0 auto;
+            padding: 64px 24px;
+        }
+
+        .s4 h1 {
+            font-size: 36px;
+            margin-bottom: 24px;
+        }
+
+        .s4 p {
+            margin-bottom: 16px;
+            font-size: 15px;
+        }
+
+        .s4 h3 {
+            color: rgb(117, 117, 117);
+            font-family: "Times New Roman", Georgia, serif;
+            letter-spacing: normal;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 20px 0;
+        }
+
+        .s4 form {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .s4 input {
+            width: 100%;
+            padding: 16px 8px;
+            border: none;
+            border-bottom: 1px solid lightgray;
+            font-family: inherit;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .s4 input:focus {
+            border-bottom-color: black;
+        }
+
+        .s4 button {
+            align-self: flex-start;
+            background: whitesmoke;
+            color: black;
+            border: 1px solid lightgray;
+            padding: 12px 24px;
+            margin-top: 12px;
+            font-family: inherit;
+            font-size: 15px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .s4 button:hover {
+            background: gray;
+        }
+
+        .s5 img {
+            width: 100%;
+            display: block;
+        }
+
+        footer {
+            background: whitesmoke;
+            text-align: center;
+            padding: 32px 0;
+            font-size: 15px;
+        }
+
+        footer a {
+            color: black;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="#home">Gourmet au Catering</a>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="s1" id="home">
+        <h1>Le Catering</h1>
+    </section>
+
+    <section class="s2" id="about">
+        <div>
+            <img src="https://www.w3schools.com/w3css/img_tablesetting2.jpg" alt="img">
+        </div>
+        <div>
+            <h1>About Catering</h1>
+            <h4>Tradition since 1889</h4>
+            <p>The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur adipiscing
+                elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+                laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+        </div>
+    </section>
+
+    <section class="s3" id="menu">
+        <div>
+            <h1>Our Menu</h1>
+            <h2>Bread Basket</h2>
+            <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+            <h2>Belgian Waffle</h2>
+            <p>Vanilla flavored batter with malted flour 7.50</p>
+            <h2>Scrambled Eggs</h2>
+            <p>Scrambled eggs, roasted red pepper and garlic, with green onions 7.50</p>
+            <h2>Blueberry Pancakes</h2>
+            <p>With syrup, butter and lots of berries 8.50</p>
+        </div>
+        <div>
+            <img src="https://www.w3schools.com/w3css/img_tablesetting.jpg" alt="img">
+        </div>
+    </section>
+
+    <section class="s4" id="contact">
+        <h1>Contact</h1>
+        <p>We offer full-service catering for any event, large or small.</p>
+        <h3>Catering Service, 42nd Living St, 43043 New York, NY</h3>
+        <p>You can also contact us by phone 00553123-2323 or email catering@catering.com, or send us a message here:</p>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="number" placeholder="How many people" required>
+            <input type="datetime-local" required>
+            <input type="text" placeholder="Message / Special requirements" required>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <section class="s5">
+        <img src="https://www.w3schools.com/w3css/map.jpg" alt="img">
+    </section>
+
+    <footer>
+        <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+    </footer>
+</body>
+
+</html>

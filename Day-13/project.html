@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jevelin - Business Template</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header {
+            min-height: 100vh;
+            color: white;
+            background:
+                linear-gradient(rgba(18, 20, 38, 0.78), rgba(18, 20, 38, 0.82)),
+                url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuWpzyk-LM79FGzT3T1uUDiVpUUsnsgqWjoAZ-sIOUIw&s=10');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .p1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 60px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .p1 .c1 {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .p1 .c1 p {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .p1 .c2 {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .p1 .c2 i {
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .p1 .c2 i:hover {
+            color: #6355ff;
+        }
+
+        .p1 .c2 span {
+            margin-left: 14px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+        }
+
+        .p2 {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 24px 60px 70px;
+        }
+
+        .p2 .c1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .p2 .c1 h1 {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .p2 .c1 nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .p2 .c1 nav a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            padding-bottom: 4px;
+            transition: color 0.3s;
+        }
+
+        .p2 .c1 nav a:first-child {
+            color: #ffffff;
+            border-bottom: 2px solid #5243ff;
+        }
+
+        .p2 .c1 nav a:hover {
+            color: #8c82ff;
+        }
+
+        .p2 .c1 nav button {
+            background-color: #4b3bff;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .p2 .c1 nav button:hover {
+            background-color: #3a2be0;
+        }
+
+        .p2 .c2 {
+            text-align: center;
+            margin: 70px 0 60px;
+        }
+
+        .p2 .c2 p:first-child {
+            font-size: 17px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 12px;
+        }
+
+        .p2 .c2 p:last-child {
+            font-size: 60px;
+            font-weight: 300;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+
+
+        .p2 .c3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+            max-width: 900px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .p2 .c3 .s i {
+            width: 48px;
+            height: 48px;
+            border: 1.5px solid blue;
+            border-radius: 6px;
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .p2 .c3 .s h4 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .p2 .c3 .s p {
+            font-size: 13px;
+            color: gainsboro;
+            line-height: 1.6;
+            max-width: 220px;
+        }
+
+        .s1 {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 100px 40px;
+            display: grid;
+            grid-template-columns: 1fr 1.35fr;
+            align-items: center;
+            gap: 70px;
+            background-color: white;
+        }
+
+
+        .s1 .c1 {
+            display: grid;
+            grid-template-columns: max-content max-content;
+            column-gap: 70px;
+        }
+
+        .s1 .c1>h1 {
+            grid-column: 1 / -1;
+            font-size: 40px;
+            font-weight: 300;
+            color: black;
+            line-height: 1.25;
+            margin-bottom: 24px;
+            max-width: 360px;
+        }
+
+        .s1 .c1>p {
+            grid-column: 1 / -1;
+            font-size: 14px;
+            font-weight: 400;
+            color: gray;
+            line-height: 1.85;
+            margin-bottom: 42px;
+            max-width: 360px;
+        }
+
+
+        .s1 .c1 .d h1 {
+            font-size: 42px;
+            font-weight: 300;
+            color: blue;
+            line-height: 1.15;
+            margin-bottom: 8px;
+        }
+
+        .s1 .c1 .d p {
+            font-size: 14px;
+            font-weight: 600;
+            color: blue;
+        }
+
+        .s1 .c2 img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="p1">
+            <div class="c1">
+                <p><i class="fa-regular fa-envelope"></i> brand@company.co</p>
+                <p><i class="fa-solid fa-phone"></i> (024) 2 6129847</p>
+                <p><i class="fa-regular fa-clock"></i> Mon. - Fri. 11AM - 19PM</p>
+            </div>
+            <div class="c2">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <span><i class="fa-solid fa-magnifying-glass"></i></span>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="p2">
+            <div class="c1">
+                <h1>Jevelin</h1>
+                <nav>
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Services</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Contacts</a>
+                    <button>Purchase</button>
+                </nav>
+            </div>
+
+            <div class="c2">
+                <p>Compliment your ideas with</p>
+                <p>Perfect business template</p>
+            </div>
+
+            <div class="c3">
+                <div class="s">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h4>01. Mobile ready</h4>
+                    <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
+                </div>
+                <div class="s">
+                    <i class="fa-solid fa-pen-ruler"></i>
+                    <h4>01. Customizable</h4>
+                    <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
+                </div>
+                <div class="s">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <h4>01. Affordable</h4>
+                    <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="s1">
+        <div class="c1">
+            <h1>About our main company goal</h1>
+            <p>Vivamus fermentum, augue a gravida gravida, odio erat malesuada est, eu condimentum lorem felis sed
+                risus.</p>
+            <div class="d">
+                <h1>20+</h1>
+                <p>Investors</p>
+            </div>
+            <div class="d">
+                <h1>15k</h1>
+                <p>Projects</p>
+            </div>
+        </div>
+        <div class="c2">
+            <img src="https://jevelin.shufflehound.com/business/wp-content/uploads/sites/39/2019/11/call-1866884_1920.jpg"
+                alt="img">
+        </div>
+    </section>
+</body>
+
+</html>
