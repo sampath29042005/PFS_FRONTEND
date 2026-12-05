@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jevelin - Business Template</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -17,32 +18,56 @@
             font-family: 'Poppins', sans-serif;
         }
 
+        a {
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        button {
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid dimgray;
+        }
+
         header {
             min-height: 100vh;
             color: white;
-            background:
-                linear-gradient(rgba(18, 20, 38, 0.78), rgba(18, 20, 38, 0.82)),
-                url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuWpzyk-LM79FGzT3T1uUDiVpUUsnsgqWjoAZ-sIOUIw&s=10');
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-position: center;
             display: flex;
             flex-direction: column;
+            background: linear-gradient(rgba(0, 0, 0, 0.8)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuWpzyk-LM79FGzT3T1uUDiVpUUsnsgqWjoAZ-sIOUIw&s=10');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
         }
 
-        .p1 {
+        .p1,
+        .p2 .c1,
+        .f2 {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 14px 60px;
-            font-size: 12px;
-            color: rgba(255, 255, 255, 0.85);
         }
 
-        .p1 .c1 {
+        .p1 {
+            padding: 14px 60px;
+            font-size: 12px;
+            color: gainsboro;
+        }
+
+        .p1 .c1,
+        .p1 .c2,
+        nav,
+        .icons {
             display: flex;
             align-items: center;
-            gap: 28px;
+            gap: 24px;
         }
 
         .p1 .c1 p {
@@ -51,28 +76,17 @@
             gap: 8px;
         }
 
-        .p1 .c2 {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
         .p1 .c2 i {
             cursor: pointer;
-            transition: color 0.3s;
         }
 
-        .p1 .c2 i:hover {
-            color: #6355ff;
+        .p1 .c2 i:hover,
+        .icons a:hover {
+            color: mediumslateblue;
         }
 
         .p1 .c2 span {
-            margin-left: 14px;
-        }
-
-        hr {
-            border: none;
-            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            margin-left: 10px;
         }
 
         .p2 {
@@ -83,56 +97,40 @@
             padding: 24px 60px 70px;
         }
 
-        .p2 .c1 {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
         .p2 .c1 h1 {
             font-size: 28px;
-            font-weight: 700;
-            letter-spacing: -0.5px;
         }
 
-        .p2 .c1 nav {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-        }
-
-        .p2 .c1 nav a {
-            color: rgba(255, 255, 255, 0.9);
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 500;
-            padding-bottom: 4px;
-            transition: color 0.3s;
-        }
-
-        .p2 .c1 nav a:first-child {
-            color: #ffffff;
-            border-bottom: 2px solid #5243ff;
-        }
-
-        .p2 .c1 nav a:hover {
-            color: #8c82ff;
-        }
-
-        .p2 .c1 nav button {
-            background-color: #4b3bff;
+        .p2 nav a {
             color: white;
-            border: none;
-            padding: 12px 28px;
-            border-radius: 4px;
             font-size: 14px;
-            font-weight: 500;
-            cursor: pointer;
-            transition: background-color 0.3s;
+            padding-bottom: 4px;
         }
 
-        .p2 .c1 nav button:hover {
-            background-color: #3a2be0;
+        .p2 nav a:first-child {
+            border-bottom: 2px solid blue;
+        }
+
+        .p2 nav a:hover,
+        .f2 nav a:hover {
+            color: mediumslateblue;
+        }
+
+        .p2 nav button,
+        .s2 button,
+        .s5 .c3 button {
+            background: blue;
+            color: white;
+            border: 1.5px solid blue;
+            padding: 12px 28px;
+            transition: all;
+        }
+
+        .p2 nav button:hover,
+        .s2 button:hover,
+        .s5 .c3 button:hover {
+            background: darkblue;
+            border-color: darkblue;
         }
 
         .p2 .c2 {
@@ -142,8 +140,6 @@
 
         .p2 .c2 p:first-child {
             font-size: 17px;
-            font-weight: 400;
-            color: rgba(255, 255, 255, 0.9);
             margin-bottom: 12px;
         }
 
@@ -151,9 +147,7 @@
             font-size: 60px;
             font-weight: 300;
             line-height: 1.2;
-            letter-spacing: -0.5px;
         }
-
 
         .p2 .c3 {
             display: grid;
@@ -164,12 +158,11 @@
             margin: 0 auto;
         }
 
-        .p2 .c3 .s i {
+        .p2 .s i {
             width: 48px;
             height: 48px;
             border: 1.5px solid blue;
             border-radius: 6px;
-            background-color: transparent;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -177,30 +170,39 @@
             margin-bottom: 20px;
         }
 
-        .p2 .c3 .s h4 {
+        .p2 .s h4 {
             font-size: 16px;
-            font-weight: 600;
             margin-bottom: 10px;
         }
 
-        .p2 .c3 .s p {
+        .p2 .s p {
             font-size: 13px;
             color: gainsboro;
             line-height: 1.6;
             max-width: 220px;
         }
 
-        .s1 {
+        .s1,
+        .s2,
+        .s3,
+        .s5 {
             max-width: 1140px;
             margin: 0 auto;
-            padding: 100px 40px;
+            padding: 85px 40px;
             display: grid;
-            grid-template-columns: 1fr 1.35fr;
             align-items: center;
-            gap: 70px;
-            background-color: white;
+            background: white;
         }
 
+        .s1 {
+            grid-template-columns: 1fr 1.35fr;
+            gap: 70px;
+        }
+
+        .s2 {
+            grid-template-columns: 1.35fr 1fr;
+            gap: 70px;
+        }
 
         .s1 .c1 {
             display: grid;
@@ -208,7 +210,9 @@
             column-gap: 70px;
         }
 
-        .s1 .c1>h1 {
+        .s1 .c1>h1,
+        .s2 h1,
+        .s5 .c1 h1 {
             grid-column: 1 / -1;
             font-size: 40px;
             font-weight: 300;
@@ -218,37 +222,311 @@
             max-width: 360px;
         }
 
-        .s1 .c1>p {
+        .s1 .c1>p,
+        .s2 p,
+        .s5 .c1 p {
             grid-column: 1 / -1;
             font-size: 14px;
-            font-weight: 400;
             color: gray;
             line-height: 1.85;
-            margin-bottom: 42px;
+            margin-bottom: 36px;
             max-width: 360px;
         }
 
-
-        .s1 .c1 .d h1 {
+        .s1 .d h1 {
             font-size: 42px;
             font-weight: 300;
             color: blue;
-            line-height: 1.15;
             margin-bottom: 8px;
         }
 
-        .s1 .c1 .d p {
+        .s1 .d p {
             font-size: 14px;
             font-weight: 600;
-            color: blue;
+            color: black;
         }
 
-        .s1 .c2 img {
+        .s1 img,
+        .s2 img {
             width: 100%;
-            height: auto;
             display: block;
             border-radius: 10px;
-            object-fit: cover;
+        }
+
+        .s3 {
+            grid-template-columns: repeat(4, 1fr);
+            gap: 28px;
+            text-align: center;
+        }
+
+        .s3>p {
+            grid-column: 1 / -1;
+            font-size: 14px;
+            font-weight: 500;
+            color: blue;
+            margin-bottom: -18px;
+        }
+
+        .s3>h1 {
+            grid-column: 1 / -1;
+            font-size: 44px;
+            font-weight: 300;
+            color: black;
+            margin-bottom: 42px;
+        }
+
+        .s3 .card {
+            border: 1px solid lavender;
+            border-radius: 8px;
+            padding: 54px 26px;
+            transition: all 0.3s;
+        }
+
+        .s3 .card:hover {
+            transform: translateY(-4px);
+            border-color: mediumslateblue;
+        }
+
+        .s3 .card i {
+            font-size: 28px;
+            color: blue;
+            margin-bottom: 28px;
+        }
+
+        .s3 .card h4 {
+            font-size: 18px;
+            font-weight: 500;
+            color: black;
+            margin-bottom: 18px;
+        }
+
+        .s3 .card p {
+            font-size: 13px;
+            color: gray;
+            line-height: 1.85;
+        }
+
+        .s4,
+        .s6 {
+            min-height: 450px;
+            padding: 80px 24px;
+            color: white;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-blend-mode: multiply;
+        }
+
+        .s4 {
+            background: linear-gradient(rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1600&q=80');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .s6 {
+            background: linear-gradient(rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .s4 i {
+            font-size: 36px;
+            margin-bottom: 28px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .s4 i:hover {
+            transform: scale(1.15);
+        }
+
+        .s4 h1 {
+            font-size: 42px;
+            font-weight: 300;
+            max-width: 460px;
+            margin-bottom: 18px;
+        }
+
+        .s4 p {
+            font-size: 14px;
+            color: gainsboro;
+        }
+
+        .s6 p {
+            font-size: 14px;
+            color: rgb(127, 107, 240);
+            margin-bottom: 14px;
+        }
+
+        .s6 h1 {
+            font-size: 40px;
+            font-weight: 300;
+            max-width: 680px;
+            margin-bottom: 36px;
+        }
+
+        .s6 button {
+            background: transparent;
+            color: white;
+            border: 1.5px solid blue;
+            padding: 14px 32px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .s6 button:hover {
+            background: blue;
+        }
+
+        .s5 {
+            grid-template-columns: 1fr 1.15fr 1.15fr;
+            gap: 28px;
+        }
+
+        .s5 .c2,
+        .s5 .c3 {
+            padding: 54px 44px;
+            border-radius: 8px;
+        }
+
+        .s5 .c2 {
+            background: rgb(247, 247, 248);
+        }
+
+        .s5 .c3 {
+            background: white;
+            border: 1.5px solid blue;
+        }
+
+        .s5 h3 {
+            font-size: 18px;
+            color: black;
+            margin-bottom: 10px;
+        }
+
+        .s5 h2 {
+            font-size: 50px;
+            font-weight: 300;
+            color: blue;
+            margin-bottom: 24px;
+        }
+
+        .s5 .c2 p,
+        .s5 .c3 p {
+            font-size: 12.5px;
+            color: gray;
+            line-height: 1.75;
+            margin-bottom: 28px;
+        }
+
+        .s5 hr {
+            border-color: lavender;
+            margin-bottom: 28px;
+        }
+
+        .s5 ul {
+            list-style: none;
+            margin-bottom: 36px;
+        }
+
+        .s5 li {
+            font-size: 13px;
+            color: black;
+            margin-bottom: 14px;
+            display: flex;
+            gap: 14px;
+        }
+
+        .s5 li::before {
+            content: "+";
+            color: gray;
+        }
+
+        .s5 .c2 button {
+            background: transparent;
+            color: black;
+            border: 1.5px solid blue;
+            padding: 12px 28px;
+        }
+
+        .s5 .c2 button:hover {
+            background: blue;
+            color: white;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            padding: 85px 40px 40px;
+        }
+
+        .f1,
+        .f2,
+        footer hr {
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .f1 {
+            padding-bottom: 65px;
+            display: grid;
+            grid-template-columns: 1.8fr 1fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        .f1 .c1 h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .f1 .c1 p {
+            font-size: 13px;
+            color: gainsboro;
+            line-height: 1.85;
+            max-width: 230px;
+            margin-bottom: 28px;
+        }
+
+        .f1 .icons a {
+            color: white;
+            font-size: 14px;
+        }
+
+        .f1 .c2 h4 {
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+
+        .f1 .c2 a {
+            display: block;
+            color: darkgray;
+            font-size: 13px;
+            margin-bottom: 14px;
+        }
+
+        .f1 .c2 a:hover {
+            color: white;
+        }
+
+        .f2 {
+            padding-top: 32px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .f2 p {
+            font-size: 12px;
+            color: darkgray;
+        }
+
+        .f2 nav a {
+            color: white;
+            font-size: 13px;
         }
     </style>
 </head>
@@ -290,17 +568,17 @@
             </div>
 
             <div class="c3">
-                <div class="s">
+                <div class="s" data-aos="fade-up">
                     <i class="fa-solid fa-mobile-screen-button"></i>
                     <h4>01. Mobile ready</h4>
                     <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
                 </div>
-                <div class="s">
+                <div class="s" data-aos="fade-up">
                     <i class="fa-solid fa-pen-ruler"></i>
                     <h4>01. Customizable</h4>
                     <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
                 </div>
-                <div class="s">
+                <div class="s" data-aos="fade-up">
                     <i class="fa-solid fa-cart-shopping"></i>
                     <h4>01. Affordable</h4>
                     <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
@@ -308,6 +586,7 @@
             </div>
         </div>
     </header>
+
     <section class="s1">
         <div class="c1">
             <h1>About our main company goal</h1>
@@ -322,11 +601,152 @@
                 <p>Projects</p>
             </div>
         </div>
-        <div class="c2">
+        <div class="c2" data-aos="fade-left">
             <img src="https://jevelin.shufflehound.com/business/wp-content/uploads/sites/39/2019/11/call-1866884_1920.jpg"
                 alt="img">
         </div>
     </section>
+
+    <section class="s2">
+        <div class="c1" data-aos="fade-right">
+            <img src="https://jevelin.shufflehound.com/business/wp-content/uploads/sites/39/2019/11/austin-distel-wawEfYdpkag-unsplash.jpg"
+                alt="img">
+        </div>
+        <div class="c2">
+            <h1>When you put your mind to it</h1>
+            <p>Vivamus fermentum, augue a gravida gravida, odio erat malesuada est, eu condimentum lorem felis sed
+                risus.</p>
+            <button>Read more</button>
+        </div>
+    </section>
+
+    <section class="s3">
+        <p>To compliment your ideas</p>
+        <h1>Services we can provide</h1>
+        <div class="card">
+            <i class="fa-solid fa-paint-roller"></i>
+            <h4>Marketing strategies</h4>
+            <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+            <h4>Consulting</h4>
+            <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+        </div>
+        <div class="card">
+            <i class="fa-regular fa-file-powerpoint"></i>
+            <h4>Business planning</h4>
+            <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-unlock-keyhole"></i>
+            <h4>Experience</h4>
+            <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+        </div>
+    </section>
+
+    <section class="s4">
+        <i class="fa-solid fa-play"></i>
+        <h1>Video introduction presentation</h1>
+        <p>To compliment your ideas</p>
+    </section>
+
+    <section class="s5">
+        <div class="c1">
+            <h1>Check out our most popular choises</h1>
+            <p>Ut et nisi ac dui pulvinar consequat. Curabitur aliquam, felis ut ultricies porta, ante dolor iac</p>
+        </div>
+        <div class="c2" data-aos="fade-left">
+            <h3>Startup</h3>
+            <h2>$58</h2>
+            <p>Curabitur aliquam, felis ut ultricies porta, ante dolor iaculis ante, ante dolor iaculis anteet frin
+                gilla ligula tortor eget nisi.</p>
+            <hr>
+            <ul>
+                <li>Picture library</li>
+                <li>24h support</li>
+                <li>Advanced search</li>
+                <li>Template library</li>
+                <li>400 GB cloud storage</li>
+            </ul>
+            <button>Choose pricing</button>
+        </div>
+        <div class="c3" data-aos="fade-left">
+            <h3>Business</h3>
+            <h2>$120</h2>
+            <p>Curabitur aliquam, felis ut ultricies porta, ante dolor iaculis ante, ante dolor iaculis anteet frin
+                gilla ligula tortor eget nisi.</p>
+            <hr>
+            <ul>
+                <li>Picture library</li>
+                <li>24h support</li>
+                <li>Advanced search</li>
+                <li>Template library</li>
+                <li>800 GB cloud storage</li>
+            </ul>
+            <button>Choose pricing</button>
+        </div>
+    </section>
+
+    <section class="s6">
+        <p>To compliment your ideas</p>
+        <h1>Perfect business template that you will love with all heart</h1>
+        <button><i class="fa-solid fa-headset"></i> Contact us</button>
+    </section>
+
+    <footer>
+        <div class="f1">
+            <div class="c1">
+                <h2>Jevelin</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam at</p>
+                <div class="icons">
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="c2">
+                <h4>Explore</h4>
+                <a href="#">Cookies</a>
+                <a href="#">About</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Licenses</a>
+            </div>
+            <div class="c2">
+                <h4>Important</h4>
+                <a href="#">Timeline</a>
+                <a href="#">News</a>
+                <a href="#">Licensing</a>
+                <a href="#">Insight</a>
+            </div>
+            <div class="c2">
+                <h4>Categories</h4>
+                <a href="#">Strategy</a>
+                <a href="#">Terms & conditions</a>
+                <a href="#">Services</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="f2">
+            <p>Copyright 2019 Shufflehoun. All rights reserved.</p>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Pricing</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
 </body>
 
 </html>
