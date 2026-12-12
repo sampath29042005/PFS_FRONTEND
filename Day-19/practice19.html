@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="t"></h1>
+    <h2 id="std"></h2>
+    <h3 id="n"></h3>
+    <script>
+        // //task-1
+        // let name = prompt('enter your name')
+        // let age = + prompt('enter your age')
+        // let city = prompt('enter your city ')
+        // let b = document.getElementById('t')
+        // b.innerHTML=`hello my name is  ${ name } and my age is ${ age } and I'm form ${city}`
+
+        // // task-2
+        // let name1 = prompt('enter your name')
+        // let marks = + prompt('enter your marks')
+        // let grade;
+        // if (marks > 75 && marks <= 100) {
+        // grade = 'a grade'
+        // } else if (marks > 35 && marks < 75) {
+        // grade = 'b grade'
+        // } else if(marks<= 35 && marks>=0) {
+        //  grade = 'f grade'
+        // }else{
+        //  grade = 'invalid'
+        // }
+        // console.log(`hello ${name} for your ${marks} marks the grade is ${grade}`)
+
+        // let c = document.getElementById('std')
+        // c.innerHTML=`hello ${ name } for your ${ marks } marks the grade is ${grade}`
+
+        // //task-3
+        // let num = +prompt('enter a number')
+        // let eno;
+        // if (num%2==0){
+        //     eno = 'even number'
+        // }else{
+        //     eno = 'odd number'
+        // }
+        // console.log(`the number ${num} is ${eno}`)
+
+        // let d = document.getElementById('n')
+        // d.innerHTML=`the number ${num} is ${eno}`
+
+        // // task-4
+        // //4-1
+        // for (let i = 1; i <= 50; i++) {
+        // console.log(i)
+        // }    
+
+        // //4-2
+        // for (let k = 1; k <= 50; k++) {
+        //     if (k%2==0){
+        //         console.log(k)
+        //     }    
+
+        // } 
+
+        // // 4-3
+        //  for (let l = 1; l <= 50; l++) {
+        //     if (l%2!= 0){
+        //         console.log(l)
+        //     }    
+
+        // } 
+
+        // // 4-4
+        // for (let m = 1; m <= 10; m++) {
+        // console.log(m*5)
+        // }   
+
+
+        // // 4-5
+        // for (let n = 100; n>=1; n--) {
+        // console.log(n)
+        // }    
+
+
+        // // task-5
+        // let j = 1
+        // while (j <= 20) {
+        // console.log(j)
+        // j++
+        // }
+
+        let k = +prompt("enter a number")
+        do {
+            console.log(k);
+            k++;
+        } while (k <= 10);
+
+        let skill = ["HTML", "CSS", "JavaScript", "React"];
+        for (let i of skill) {
+            console.log(i[skill]);
+        }
+
+        for (let j = 1; j <= 20; j++) {
+            if (j == 10) {
+                continue;
+            }
+            if (j == 15) {
+                break;
+            }
+            console.log(j);
+        }
+
+        
+
+
+
+    </script>
+</body>
+
+</html>

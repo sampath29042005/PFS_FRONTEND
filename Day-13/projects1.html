@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jevelin - Business Template</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-dark: #3730a3;
+            --primary-light: #818cf8;
+            --dark: #0f172a;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --light-bg: #f8fafc;
+            --border-light: #e2e8f0;
+            --transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            color: var(--text-main);
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        button {
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        button:active {
+            transform: scale(0.97);
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        /* ================= HEADER ================= */
+        header {
+            min-height: 100vh;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.72)),
+                url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuWpzyk-LM79FGzT3T1uUDiVpUUsnsgqWjoAZ-sIOUIw&s=10');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .p1,
+        .p2 .c1,
+        .f2 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .p1 {
+            padding: 14px 60px;
+            font-size: 12px;
+            color: #cbd5e1;
+        }
+
+        .p1 .c1,
+        .p1 .c2,
+        nav,
+        .icons {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .p1 .c1 p {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .p1 .c2 i {
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .p1 .c2 i:hover,
+        .icons a:hover {
+            color: var(--primary-light);
+            transform: translateY(-2px);
+        }
+
+        .p1 .c2 span {
+            margin-left: 10px;
+        }
+
+        .p2 {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 24px 60px 70px;
+        }
+
+        .p2 .c1 {
+            position: relative;
+        }
+
+        .p2 .c1 h1 {
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #ffffff;
+            padding: 8px 12px;
+            font-size: 18px;
+        }
+
+        .p2 nav a {
+            color: #e2e8f0;
+            font-size: 14px;
+            padding-bottom: 4px;
+            position: relative;
+        }
+
+        .p2 nav a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-light);
+            transition: width 0.3s ease;
+        }
+
+        .p2 nav a:first-child::after,
+        .p2 nav a:hover::after {
+            width: 100%;
+        }
+
+        .p2 nav a:hover,
+        .f2 nav a:hover {
+            color: #ffffff;
+        }
+
+        .p2 nav button,
+        .s2 button,
+        .s5 .c3 button {
+            background: var(--primary);
+            color: #ffffff;
+            border: 1.5px solid var(--primary);
+            padding: 12px 28px;
+            transition: var(--transition);
+        }
+
+        .p2 nav button:hover,
+        .s2 button:hover,
+        .s5 .c3 button:hover {
+            background: var(--primary-dark);
+            border-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.3);
+        }
+
+        .p2 .c2 {
+            text-align: center;
+            margin: 70px 0 60px;
+        }
+
+        .p2 .c2 p:first-child {
+            font-size: clamp(14px, 2vw, 17px);
+            color: var(--primary-light);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .p2 .c2 p:last-child {
+            font-size: clamp(34px, 5vw, 60px);
+            font-weight: 300;
+            line-height: 1.2;
+        }
+
+        .p2 .c3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            max-width: 960px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .p2 .s {
+            padding: 20px;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .p2 .s:hover {
+            background: rgba(255, 255, 255, 0.06);
+            transform: translateY(-5px);
+        }
+
+        .p2 .s i {
+            width: 48px;
+            height: 48px;
+            border: 1.5px solid var(--primary-light);
+            color: var(--primary-light);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            margin-bottom: 20px;
+            transition: var(--transition);
+        }
+
+        .p2 .s:hover i {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #ffffff;
+        }
+
+        .p2 .s h4 {
+            font-size: 16px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .p2 .s p {
+            font-size: 13px;
+            color: #cbd5e1;
+            line-height: 1.6;
+            max-width: 240px;
+        }
+
+        /* ================= SECTIONS ================= */
+        .s1,
+        .s2,
+        .s3,
+        .s5 {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 90px 40px;
+            display: grid;
+            align-items: center;
+            background: #ffffff;
+        }
+
+        .s1 {
+            grid-template-columns: 1fr 1.35fr;
+            gap: 70px;
+        }
+
+        .s2 {
+            grid-template-columns: 1.35fr 1fr;
+            gap: 70px;
+        }
+
+        .s1 .c1 {
+            display: grid;
+            grid-template-columns: max-content max-content;
+            column-gap: 60px;
+        }
+
+        .s1 .c1 > h1,
+        .s2 h1,
+        .s5 .c1 h1 {
+            grid-column: 1 / -1;
+            font-size: clamp(28px, 3.5vw, 40px);
+            font-weight: 300;
+            color: var(--dark);
+            line-height: 1.25;
+            margin-bottom: 24px;
+            max-width: 380px;
+        }
+
+        .s1 .c1 > p,
+        .s2 p,
+        .s5 .c1 p {
+            grid-column: 1 / -1;
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.85;
+            margin-bottom: 36px;
+            max-width: 380px;
+        }
+
+        .s1 .d h1 {
+            font-size: 42px;
+            font-weight: 400;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        .s1 .d p {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .img-wrap {
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+        }
+
+        .s1 img,
+        .s2 img {
+            width: 100%;
+            display: block;
+            transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .img-wrap:hover img {
+            transform: scale(1.05);
+        }
+
+        /* ================= SERVICES ================= */
+        .s3 {
+            grid-template-columns: repeat(4, 1fr);
+            gap: 28px;
+            text-align: center;
+        }
+
+        .s3 > p {
+            grid-column: 1 / -1;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: -14px;
+        }
+
+        .s3 > h1 {
+            grid-column: 1 / -1;
+            font-size: clamp(28px, 4vw, 44px);
+            font-weight: 300;
+            color: var(--dark);
+            margin-bottom: 36px;
+        }
+
+        .s3 .card {
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 48px 24px;
+            background: #ffffff;
+            transition: var(--transition);
+        }
+
+        .s3 .card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary-light);
+            box-shadow: 0 20px 35px rgba(79, 70, 229, 0.08);
+        }
+
+        .s3 .card i {
+            font-size: 28px;
+            color: var(--primary);
+            margin-bottom: 24px;
+            transition: var(--transition);
+        }
+
+        .s3 .card:hover i {
+            transform: scale(1.15);
+            color: var(--primary-dark);
+        }
+
+        .s3 .card h4 {
+            font-size: 17px;
+            font-weight: 500;
+            color: var(--dark);
+            margin-bottom: 14px;
+        }
+
+        .s3 .card p {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        /* ================= BANNERS ================= */
+        .s4,
+        .s6 {
+            min-height: 440px;
+            padding: 80px 24px;
+            color: #ffffff;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .s4 {
+            background: linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.78)),
+                url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1600&q=80');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .s6 {
+            background: linear-gradient(rgba(15, 23, 42, 0.82), rgba(15, 23, 42, 0.82)),
+                url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .play-btn {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background: rgba(79, 70, 229, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 28px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.6);
+            animation: pulse 2s infinite;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.1);
+            background: var(--primary);
+        }
+
+        .play-btn i {
+            font-size: 22px;
+            margin-left: 4px;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(129, 140, 248, 0.6);
+            }
+            70% {
+                box-shadow: 0 0 0 20px rgba(129, 140, 248, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(129, 140, 248, 0);
+            }
+        }
+
+        .s4 h1 {
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 300;
+            max-width: 480px;
+            margin-bottom: 16px;
+        }
+
+        .s4 p {
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+
+        .s6 p {
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--primary-light);
+            margin-bottom: 14px;
+        }
+
+        .s6 h1 {
+            font-size: clamp(26px, 4vw, 40px);
+            font-weight: 300;
+            max-width: 680px;
+            margin-bottom: 36px;
+        }
+
+        .s6 button {
+            background: transparent;
+            color: #ffffff;
+            border: 1.5px solid var(--primary-light);
+            padding: 14px 32px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .s6 button:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(79, 70, 229, 0.35);
+        }
+
+        /* ================= PRICING ================= */
+        .s5 {
+            grid-template-columns: 1fr 1.15fr 1.15fr;
+            gap: 28px;
+        }
+
+        .s5 .c2,
+        .s5 .c3 {
+            padding: 48px 36px;
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .s5 .c2 {
+            background: var(--light-bg);
+            border: 1px solid var(--border-light);
+        }
+
+        .s5 .c3 {
+            background: #ffffff;
+            border: 2px solid var(--primary);
+            box-shadow: 0 20px 40px rgba(79, 70, 229, 0.1);
+        }
+
+        .s5 .c2:hover,
+        .s5 .c3:hover {
+            transform: translateY(-6px);
+        }
+
+        .s5 h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .s5 h2 {
+            font-size: 48px;
+            font-weight: 300;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .s5 .c2 p,
+        .s5 .c3 p {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.75;
+            margin-bottom: 28px;
+        }
+
+        .s5 hr {
+            border-top: 1px solid var(--border-light);
+            margin-bottom: 28px;
+        }
+
+        .s5 ul {
+            list-style: none;
+            margin-bottom: 36px;
+        }
+
+        .s5 li {
+            font-size: 13.5px;
+            color: var(--text-main);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .s5 li::before {
+            content: "+";
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .s5 .c2 button {
+            background: transparent;
+            color: var(--dark);
+            border: 1.5px solid var(--primary);
+            padding: 12px 28px;
+            width: 100%;
+        }
+
+        .s5 .c3 button {
+            width: 100%;
+        }
+
+        .s5 .c2 button:hover {
+            background: var(--primary);
+            color: #ffffff;
+            transform: translateY(-3px);
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background: var(--dark);
+            color: #ffffff;
+            padding: 85px 40px 40px;
+        }
+
+        .f1,
+        .f2,
+        footer hr {
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .f1 {
+            padding-bottom: 65px;
+            display: grid;
+            grid-template-columns: 1.8fr 1fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        .f1 .c1 h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .f1 .c1 p {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.85;
+            max-width: 240px;
+            margin-bottom: 28px;
+        }
+
+        .f1 .icons a {
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+
+        .f1 .c2 h4 {
+            font-size: 15px;
+            font-weight: 500;
+            margin-bottom: 22px;
+        }
+
+        .f1 .c2 a {
+            display: block;
+            color: #94a3b8;
+            font-size: 13px;
+            margin-bottom: 14px;
+        }
+
+        .f1 .c2 a:hover {
+            color: #ffffff;
+            transform: translateX(4px);
+        }
+
+        .f2 {
+            padding-top: 32px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .f2 p {
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        .f2 nav a {
+            color: #cbd5e1;
+            font-size: 13px;
+        }
+
+        /* ================= RESPONSIVE BREAKPOINTS ================= */
+        @media (max-width: 1024px) {
+            .p1,
+            .p2 {
+                padding-left: 30px;
+                padding-right: 30px;
+            }
+
+            .s1,
+            .s2,
+            .s3,
+            .s5 {
+                padding: 70px 30px;
+                gap: 40px;
+            }
+
+            .s3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .s5 {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .s5 .c1 {
+                grid-column: 1 / -1;
+                text-align: center;
+                justify-items: center;
+            }
+
+            .s5 .c1 h1,
+            .s5 .c1 p {
+                max-width: 540px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .f1 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .p1 {
+                display: none;
+            }
+
+            .p2 {
+                padding: 20px 24px 50px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .p2 nav {
+                position: absolute;
+                top: 60px;
+                left: 0;
+                width: 100%;
+                background: rgba(15, 23, 42, 0.96);
+                backdrop-filter: blur(10px);
+                flex-direction: column;
+                padding: 24px;
+                gap: 18px;
+                border-radius: 10px;
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(-10px);
+                transition: var(--transition);
+                z-index: 100;
+            }
+
+            .p2 nav.active {
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
+            }
+
+            .p2 nav button {
+                width: 100%;
+            }
+
+            .p2 .c2 {
+                margin: 50px 0 40px;
+            }
+
+            .p2 .c3 {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .p2 .s p {
+                max-width: 100%;
+            }
+
+            .s1,
+            .s2,
+            .s3,
+            .s5 {
+                grid-template-columns: 1fr;
+                padding: 60px 24px;
+            }
+
+            /* Put text above image on mobile for .s2 */
+            .s2 .c1 {
+                order: 2;
+            }
+
+            .s2 .c2 {
+                order: 1;
+            }
+
+            .s1 .c1 {
+                column-gap: 40px;
+            }
+
+            .f1 {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .f2 {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .f2 nav {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="home">
+        <div class="p1">
+            <div class="c1">
+                <p><i class="fa-regular fa-envelope"></i> brand@company.co</p>
+                <p><i class="fa-solid fa-phone"></i> (024) 2 6129847</p>
+                <p><i class="fa-regular fa-clock"></i> Mon. - Fri. 11AM - 19PM</p>
+            </div>
+            <div class="c2">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <span><i class="fa-solid fa-magnifying-glass"></i></span>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="p2">
+            <div class="c1">
+                <h1>Jevelin</h1>
+                <button class="menu-toggle" aria-label="Toggle Menu" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <nav id="mainNav">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#contact">Contacts</a>
+                    <button>Purchase</button>
+                </nav>
+            </div>
+
+            <div class="c2" data-aos="fade-up">
+                <p>Compliment your ideas with</p>
+                <p>Perfect business template</p>
+            </div>
+
+            <div class="c3">
+                <div class="s" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h4>01. Mobile ready</h4>
+                    <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
+                </div>
+                <div class="s" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-pen-ruler"></i>
+                    <h4>02. Customizable</h4>
+                    <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
+                </div>
+                <div class="s" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <h4>03. Affordable</h4>
+                    <p>Lorem ipsum dolor sit amet, Phasellus id erat eu.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="s1" id="about">
+        <div class="c1" data-aos="fade-right">
+            <h1>About our main company goal</h1>
+            <p>Vivamus fermentum, augue a gravida gravida, odio erat malesuada est, eu condimentum lorem felis sed risus.</p>
+            <div class="d">
+                <h1>20+</h1>
+                <p>Investors</p>
+            </div>
+            <div class="d">
+                <h1>15k</h1>
+                <p>Projects</p>
+            </div>
+        </div>
+        <div class="c2 img-wrap" data-aos="fade-left">
+            <img src="https://jevelin.shufflehound.com/business/wp-content/uploads/sites/39/2019/11/call-1866884_1920.jpg" alt="Team meeting">
+        </div>
+    </section>
+
+    <section class="s2">
+        <div class="c1 img-wrap" data-aos="fade-right">
+            <img src="https://jevelin.shufflehound.com/business/wp-content/uploads/sites/39/2019/11/austin-distel-wawEfYdpkag-unsplash.jpg" alt="Collaboration">
+        </div>
+        <div class="c2" data-aos="fade-left">
+            <h1>When you put your mind to it</h1>
+            <p>Vivamus fermentum, augue a gravida gravida, odio erat malesuada est, eu condimentum lorem felis sed risus.</p>
+            <button>Read more</button>
+        </div>
+    </section>
+
+    <section class="s3" id="services">
+        <p>To compliment your ideas</p>
+        <h1>Services we can provide</h1>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+            <i class="fa-solid fa-paint-roller"></i>
+            <h4>Marketing strategies</h4>
+            <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+            <h4>Consulting</h4>
+            <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+            <i class="fa-regular fa-file-powerpoint"></i>
+            <h4>Business planning</h4>
+            <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="400">
+            <i class="fa-solid fa-unlock-keyhole"></i>
+            <h4>Experience</h4>
+            <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+        </div>
+    </section>
+
+    <section class="s4">
+        <div class="play-btn" data-aos="zoom-in">
+            <i class="fa-solid fa-play"></i>
+        </div>
+        <h1 data-aos="fade-up">Video introduction presentation</h1>
+        <p data-aos="fade-up" data-aos-delay="100">To compliment your ideas</p>
+    </section>
+
+    <section class="s5" id="pricing">
+        <div class="c1" data-aos="fade-right">
+            <h1>Check out our most popular choices</h1>
+            <p>Ut et nisi ac dui pulvinar consequat. Curabitur aliquam, felis ut ultricies porta, ante dolor iac</p>
+        </div>
+        <div class="c2" data-aos="fade-up" data-aos-delay="100">
+            <h3>Startup</h3>
+            <h2>$58</h2>
+            <p>Curabitur aliquam, felis ut ultricies porta, ante dolor iaculis ante, ante dolor iaculis anteet fringilla ligula tortor eget nisi.</p>
+            <hr>
+            <ul>
+                <li>Picture library</li>
+                <li>24h support</li>
+                <li>Advanced search</li>
+                <li>Template library</li>
+                <li>400 GB cloud storage</li>
+            </ul>
+            <button>Choose pricing</button>
+        </div>
+        <div class="c3" data-aos="fade-up" data-aos-delay="200">
+            <h3>Business</h3>
+            <h2>$120</h2>
+            <p>Curabitur aliquam, felis ut ultricies porta, ante dolor iaculis ante, ante dolor iaculis anteet fringilla ligula tortor eget nisi.</p>
+            <hr>
+            <ul>
+                <li>Picture library</li>
+                <li>24h support</li>
+                <li>Advanced search</li>
+                <li>Template library</li>
+                <li>800 GB cloud storage</li>
+            </ul>
+            <button>Choose pricing</button>
+        </div>
+    </section>
+
+    <section class="s6" id="contact">
+        <p data-aos="fade-up">To compliment your ideas</p>
+        <h1 data-aos="fade-up" data-aos-delay="100">Perfect business template that you will love with all heart</h1>
+        <button data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-headset"></i> Contact us</button>
+    </section>
+
+    <footer>
+        <div class="f1">
+            <div class="c1">
+                <h2>Jevelin</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam at</p>
+                <div class="icons">
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="c2">
+                <h4>Explore</h4>
+                <a href="#">Cookies</a>
+                <a href="#">About</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Licenses</a>
+            </div>
+            <div class="c2">
+                <h4>Important</h4>
+                <a href="#">Timeline</a>
+                <a href="#">News</a>
+                <a href="#">Licensing</a>
+                <a href="#">Insight</a>
+            </div>
+            <div class="c2">
+                <h4>Categories</h4>
+                <a href="#">Strategy</a>
+                <a href="#">Terms &amp; conditions</a>
+                <a href="#">Services</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="f2">
+            <p>Copyright 2019 Shufflehound. All rights reserved.</p>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80
+        });
+
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            nav.classList.toggle('active');
+        }
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('#mainNav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mainNav').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
