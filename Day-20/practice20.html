@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+        #container>div{
+            background: lightblue;
+            color: white;
+            margin: 10px;
+        }
+        button{
+            background: lightcoral;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <button onclick="collect_details()"><b>Add Details</b></button>
+    <div id="container"></div>
+    <script>
+        function collect_details() {
+            name = prompt("enter name:")
+            marks = +prompt("enter marks:")
+            branch = prompt("enter branch:")
+            console.log(name)
+            console.log(marks)
+            console.log(branch)
+
+            let output = `
+            <div>
+                <h4>Name: ${name}</h4>    
+                <h4>Marks: ${marks}</h4>    
+                <h4>Branch: ${branch}</h4>    
+            </div>
+            `
+            console.log(output)
+            let container = document.getElementById("container");
+            container.innerHTML += output;
+        }
+    </script>
+</body>
+
+</html>
