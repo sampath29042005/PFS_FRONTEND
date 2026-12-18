@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="registerForm">
+        <input type="text" id="inp1"><br>
+        <input type="email" id="inp2"><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        let form = document.getElementById('registerForm')
+        form.onsubmit=function (e){
+            //it will prevent the automatic from resubmission
+            e.preventDefault()
+            //how to access from values
+            console.log(e.target[0].value);
+            console.log(e.target[1].value);
+            // 2nd way
+            let inp1 = document.getElementById('inp1') 
+            console.log(inp1.value);
+            let inp2 = document.getElementById('inp2')            
+            console.log(inp2.value);
+            console.log('Form submmited');
+            
+        }
+
+
+        let str ='1234567891'
+        let pattern =/[0-9]{10}/
+        console.log(str.match(pattern));
+        
+        let emailpattern=/[a-z0-9.]+@[a-z]+\.[a-z]{2,4}/
+        let email='abc@gmail.com'
+        console.log(email.match(emailpattern));
+
+        let pwdpattern =/(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[@#$%^]).{8,12}/
+        let password = 'Admin@1234'
+        console.log(password.match(pwdpattern));
+        
+        
+    </script>
+</body>
+</html>

@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
     <script>
         /*
@@ -15,25 +17,25 @@
         
 
         */
-       let str ='hello world'
-       str[0]='z'
-       console.log(str)
-       console.log(str[0])
-       console.log(str[-1])
-       console.log(str.length)
-       console.log(str.charAt(0))
-       console.log(str.charAt(4))
-       console.log(str.at(-1))
-       console.log(str.at(-3))
-       console.log(str.charCodeAt(1))
-       console.log(str.charCodeAt(10))
-       console.log(String.fromCharCode(65))
-       console.log(str.toUpperCase())
-       console.log(str.toLowerCase())
-       console.log(str.slice(4,8))
-       console.log(str.slice(8))
-       console.log(str.slice(-6))
-        let str2='          javascript is amazing          '
+        let str = 'hello world'
+        str[0] = 'z'
+        console.log(str)
+        console.log(str[0])
+        console.log(str[-1])
+        console.log(str.length)
+        console.log(str.charAt(0))
+        console.log(str.charAt(4))
+        console.log(str.at(-1))
+        console.log(str.at(-3))
+        console.log(str.charCodeAt(1))
+        console.log(str.charCodeAt(10))
+        console.log(String.fromCharCode(65))
+        console.log(str.toUpperCase())
+        console.log(str.toLowerCase())
+        console.log(str.slice(4, 8))
+        console.log(str.slice(8))
+        console.log(str.slice(-6))
+        let str2 = '          javascript is amazing          '
         console.log(str2.trim())
         console.log(str2.trim().split(''))
         console.log(str2.trim().split(' '))
@@ -42,29 +44,21 @@
 
         let name = 'jhon '
         let city = 'vizag'
-        console.log(name.concat("",city))
+        console.log(name.concat("", city))
         console.log(name.repeat(5))
-        console.log(str2.replace('javascript','react'))
+        console.log(str2.replace('javascript', 'react'))
 
         console.log(name.indexOf('j'))
         console.log(name.indexOf('o'))
         console.log(str2.includes('javascript'))
 
-        function ispalindrome(str1){
+        function ispalindrome(str1) {
             let str3 = str1.split('').reverse().join('')
-            console.log(str3==str1)
+            console.log(str3 == str1)
         }
         ispalindrome('mom')
         ispalindrome('daddy')
-
-        
-
-       
-
-
-
-
-
     </script>
 </body>
+
 </html>

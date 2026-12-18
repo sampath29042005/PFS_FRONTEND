@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr=['html','css','js']
+        console.log(arr);
+        console.log(arr[0]);
+        console.log(arr[1]);
+        console.log(arr[-1]);
+
+        arr[0]='html5'
+        arr[3] = 'react'
+        arr[4] = 'python'
+        console.log(arr)
+
+        console.log(arr.length);
+        console.log(arr.at(0));
+        console.log(arr.at(-1));
+
+
+        arr.splice(-1,1)
+        arr.splice(0,3,'pyhton','java','mangodb')
+        arr.splice(3,0,'html','css','js')
+
+        arr.push('bootstrap')
+        arr.push('tailwind')
+        arr.pop()
+        arr.unshift('web fundamental')
+        arr.unshift('basic')
+        arr.shift()
+        console.log(arr)
+
+        console.log(arr.reverse());
+        console.log(arr.join(' '));
+        console.log(arr.join(' '));
+        console.log(arr.join(' "tech" '));
+        
+        console.log(arr.concat(['mysql'],['flask']));
+        console.log(arr);
+
+
+        console.log(arr.indexOf('js'));
+        console.log(arr.includes('bootstrap'));
+        console.log(arr.includes('Bootstrap'));
+
+        let obj ={
+            name:'jhon'
+        }
+
+        console.log(obj.name);
+        console.log(obj['name']);
+
+        obj.age='25'
+        obj['city']='vizag'
+
+        delete obj['age']
+        //delete obj.age
+        console.log(obj);
+
+        console.log(Object.keys(obj));
+        console.log(Object.keys(obj));
+        console.log(Object.entries(obj));
+        
+
+        let obj2={
+            name:'jessy'
+        }
+
+        Object.freeze(obj2)
+        obj2.name='jesssyyyyy'        
+        obj2.age=25
+        obj2.age=26
+        delete obj2.name
+        console.log(obj2);
+        
+
+        
+        // let arr2 = ['html','css',['js',['react',['bootstrap',]]]]
+        // console.log(arr2.flat(4));
+        
+        
+        
+
+        
+        
+        
+    </script>
+</body>
+</html>
