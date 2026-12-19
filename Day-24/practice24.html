@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //Arrays task
+        //t-1
+        let movies = ["Spider-man-1", "Spider-man-2", "Spider-man-3"];
+        movies.push("Spider-man-4"); // Adding an element
+
+
+        for (let i = 0; i < movies.length; i++) {
+            console.log(movies[i]);
+        }
+
+
+        for (let index in movies) {
+            console.log(movies[index]);
+        }
+
+
+        for (let movie of movies) {
+            console.log(movie);
+        }
+
+
+        //t-2
+        let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes"];
+
+        fruits.shift();
+        fruits.pop();
+
+        console.log(fruits);
+
+
+        //t-3
+        let numbers = [10, 20, 30, 40, 50];
+        let reversed = [];
+
+        for (let i = numbers.length - 1; i >= 0; i--) {
+            reversed.push(numbers[i]);
+        }
+
+        console.log("Original:", numbers);
+        console.log("Reversed:", reversed);
+
+        //t-4
+        let arr1 = [12, 3, 5, 6, 22, 56, 29];
+        let evenNumbers = [];
+        let oddNumbers = [];
+        let evensum = 0;
+        let oddsum = 0;
+
+        for (let num of arr1) {
+            if (num % 2 === 0) {
+                evenNumbers.push(num);
+                evensum += num;
+            } else {
+                oddNumbers.push(num);
+                oddsum += num;
+            }
+        }
+
+        console.log("Even numbers:", evenNumbers);
+        console.log("Odd numbers:", oddNumbers);
+        console.log("evensum:", evensum);
+        console.log("oddsum:", oddsum);
+
+        //t-5
+        let arr2 = ["apple", "banana", "mango", "banana", 3, 4, 5, 6, true, { name: "object" }];
+
+        let num = [];
+        let str = [];
+        let bool = [];
+        let obj = [];
+
+        for (let i = 0; i < arr2.length; i++) {
+            if (typeof arr2[i] === "number") {
+                num.push(arr2[i]);
+            } else if (typeof arr2[i] === "string") {
+                str.push(arr2[i]);
+            } else if (typeof arr2[i] === "boolean") {
+                bool.push(arr2[i]);
+            } else if (typeof arr2[i] === "object") {
+                obj.push(arr2[i]);
+            }
+        }
+
+        console.log("num =", num);
+        console.log("str =", str);
+        console.log("bool =", bool);
+        console.log("obj =", obj);
+    </script>
+</body>
+
+</html>
