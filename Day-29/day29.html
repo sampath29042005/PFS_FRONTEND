@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        /*
+        synchroous js
+        asynchronous js
+        callback functions
+        promises
+       it is object that represents the eventual
+        completion or failure of an 
+        asynchonrous operaation
+
+        promise had three states
+        1) fullfilled
+        2) rejected
+        3) pending
+
+        1) creating a promise
+        let val=10
+        let prom=new Promise((res,rej)=>{
+        if(val==10){
+        res('promise is resolved')
+        }else{
+        rej('promise is rejected')
+        }
+        })
+
+        2) consuming a promise
+           a) using .then.catch
+
+           prom.then((res)=>{console.log(res)})
+           .catch((err)=>{console.log(err)})
+
+
+           b) async await
+
+       
+        */ 
+
+          let val=10
+        let prom=new Promise((res,rej)=>{
+        if(val==10){
+        res('promise is resolved')
+        }else{
+        rej('promise is rejected')
+        }
+        })
+
+
+          prom.then((res)=>{console.log(res)})
+           .catch((err)=>{console.log(err)})
+
+           //async- it will function as asynchronous
+          async function getprom(){
+            //await - it will pause the execution of js until promise is settled
+            let res=await prom
+            console.log(res)
+           }
+           getprom()
+
+
+
+        let cart=new Promise((res)=>{
+            setTimeout(() => {
+              res('products are added to the cart')  
+            }, 8000);
+        })
+        let payment=new Promise((res)=>{
+            setTimeout(() => {
+                res('payment processed')
+            }, 3000);
+        })
+        let order=new Promise((res)=>{
+             setTimeout(() => {
+                res('order complted')
+             }, 2000);
+        })
+
+       async function ecom(){
+             let c=await cart
+             console.log(c)
+             let p=await payment
+             console.log(p)
+             let o=await order
+             console.log(o)
+        }
+        ecom()
+
+
+
+        // cart.then((data)=>{
+        //   console.log(data)
+        //   return payment
+        // }).then((data)=>{
+        //     console.log(data)
+        //    return order
+        // }).then((data)=>{
+        //     console.log(data)
+        // }).catch((err)=>console.log(err))\
+
+        // Promise.any([cart,payment,order]).then((data)=>{
+        //    console.log(data)
+        // })
+
+
+        //   Promise.all([cart,payment,order]).then((data)=>{
+        //    console.log(data)
+        // })
+
+
+        /*
+        api
+    -application programming interface
+    it is used to form the communication between the two layers
+
+    spotify- api
+    cricket-api
+    news-api
+    images-api
+    quotes- random quotes api
+    weather - api
+
+    fetch()
+    fetch is used to make an network request (api call) and it will returns promise
+    we can consume using .then.catch or async await
+        */ 
+
+        let apilink='https://fakestoreapi.com/products/'
+
+        fetch(apilink).then((result)=>result.json())
+        .then((finalresult)=>console.log(finalresult))
+        .catch(err=>console.log(err))
+        
+        async function getapidata(){
+            let data=await fetch(apilink)
+            let finaldata=await data.json()
+            console.log(finaldata)
+        }
+        getapidata()
+        //creating cards using map
+        //api call- any theme
+    </script>
+    
+</body>
+</html>
