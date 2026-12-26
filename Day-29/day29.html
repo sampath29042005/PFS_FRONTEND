@@ -130,6 +130,18 @@
     fetch()
     fetch is used to make an network request (api call) and it will returns promise
     we can consume using .then.catch or async await
+
+
+    async function getapidata() {
+            try {
+                let data = await fetch(apilink);
+                let finaldata = await data.json();
+                displayproducts(finaldata); // Pass the fetched data here
+            } catch (err) {
+                console.log('Error fetching products:', err);
+            }
+        }
+
         */ 
 
         let apilink='https://fakestoreapi.com/products/'

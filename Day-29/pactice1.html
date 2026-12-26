@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Shopping App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .controls {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 200px));
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        input,
+        select,
+        button {
+            padding: 10px;
+            border: 1px solid lightgrey;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        button {
+            background: darkblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: blue;
+        }
+
+        #products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            display: grid;
+            gap: 8px;
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Simple Shopping App</h1>
+    <div class="controls">
+        <input type="text" placeholder="Search products..." id="search">
+
+        <select id="category">
+            <option value="">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="men's clothing">Men's Clothing</option>
+            <option value="jewelery">Jewelery</option>
+            <option value="women's clothing">Women's Clothing</option>
+        </select>
+
+        <select id="sort">
+            <option value="">Default order</option>
+            <option value="low">Price: Low - High</option>
+            <option value="high">Price: High - Low</option>
+            <option value="rating">Top Rated</option>
+        </select>
+
+        <button id="allbtn">Show All</button>
+    </div>
+
+    <div id="products"></div>
+
+    <script>
+        let apilink = 'https://fakestoreapi.com/products/'
+        let allproducts = []
+
+        fetch(apilink).then((result) => result.json())
+            .then((finalresult) => console.log(finalresult))
+            .catch(err => console.log(err))
+
+        async function getapidata() {
+            let data = await fetch(apilink)
+            let finaldata = await data.json()
+            allproducts = [...finaldata]
+            displayproducts(allproducts)
+        }
+       
+
+        function displayproducts(data) {
+            let container = document.getElementById('products');
+            let output = '';
+
+            data.forEach((val) => {
+                output += `
+            <div class="card">
+                <img src="${val.image}" alt="${val.title}" class="product-img" />
+                <h3>${val.title}</h3>
+                <p class="category">${val.category}</p>
+                <p class="description">${val.description}</p>
+                <h2 class="price">$ ${val.price}</h2>
+                <p class="rating">Rating: ⭐ ${val.rating.rate} (${val.rating.count} reviews)</p>
+            </div>
+        `;
+            });
+
+            container.innerHTML = output;
+        }
+        getapidata();
+
+
+        let search = document.getElementById('search')
+        search.addEventListener('input',function(){
+            let arr = allproducts.filter((val,ind)=>{
+                return val.title.toLowerCase().includes(search.value.toLowerCase())
+            })
+            displayproducts(arr)
+        })
+
+        let category = document.getElementById('category')
+        category.addEventListener('change',function(){
+            let arr = allproducts.filter((val)=>{
+                return category.value == '' || val.category.toLowerCase()==category.value
+            })
+            displayproducts(arr)
+        })
+
+        let sort = document.getElementById('sort')
+        sort.addEventListener('change',function(){
+            if(sort.value==''){
+                displayproducts(allproducts)
+
+            }
+            if(sort.value=='low'){
+                let arr = [...allproducts].sort((a,b)=>{
+                    return a.price - b.price
+                })
+                displayproducts(arr)
+            }
+            if(sort.value=='high'){
+                let arr = [...allproducts].sort((a,b)=>{
+                    return b.price - a.price
+                })
+                displayproducts(arr)
+            }
+            if (sort.value === 'rating') {
+                let arr = [...allproducts].sort((a, b) => b.rating.rate - a.rating.rate);
+                displayproducts(arr);
+            }
+
+        })
+
+        let allbtn = document.getElementById('allbtn')
+        allbtn.addEventListener("click",function(){
+            search.value=''
+            category.value=''
+            sort.value=''
+            displayproducts(allproducts)
+        })
+
+    </script>
+</body>
+
+</html>
